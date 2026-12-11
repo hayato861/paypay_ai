@@ -93,5 +93,6 @@ date,score,recommend,qqq_change,result,evaluation_source
 2026-12-03,35,ゴールド,2.21,Win,etf_v1
 2026-12-05,20,逆チャレンジ,2.92,Win,etf_v1
 2026-12-08,40,逆チャレンジ,-1.26,Lose,etf_v1
-2026-12-09,60,スタンダード,,Pending,
-2026-12-10,60,スタンダード,,Pending,
+2026-12-09,60,スタンダード,0.05,Win,etf_v1
+2026-12-10,60,スタンダード,-2.93,Lose,etf_v1
+2026-12-11,10,ゴールド,,Pending,
